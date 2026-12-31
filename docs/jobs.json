@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:39:29.762217+00:00",
+ "updated": "2026-12-31T21:57:44.097162+00:00",
  "jobs": [
   {
    "id": "gh-stripe-8325189",
@@ -4151,12 +4151,12 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "gh-spacex-8946470002",
+   "id": "gh-spacex-8967211002",
    "title": "Solutions Strategy & Operations Manager, Forward Deployed Engineering",
    "company": "SpaceX",
-   "location": "San Francisco, CA",
+   "location": "Palo Alto, CA",
    "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946470002?gh_jid=8946470002",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8967211002?gh_jid=8967211002",
    "posted": "2026-12-12T18:48:43-05:00",
    "source": "Company site",
    "remote": false,
@@ -4180,7 +4180,7 @@
     "Dashboards",
     "Stakeholder communication"
    ],
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "gh-figma-6249978004",
@@ -9735,6 +9735,38 @@
     "Stakeholder communication"
    ],
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "gh-andurilindustries-4619191007",
+   "title": "Production Strategy & Operations",
+   "company": "Anduril",
+   "location": "Costa Mesa, California, United States",
+   "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4619191007?gh_jid=4619191007",
+   "posted": "2026-12-22T19:46:20-05:00",
+   "source": "Company site",
+   "remote": false,
+   "role": "Business analyst",
+   "la_area": false,
+   "requirements": "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. REQUIRED QUALIFICATIONS You have 2+ years of experience in management consulting, investment banking, internal operations, a business analyst role - or some other experience where you just had to figure out how to get stuff done.",
+   "years_required": 2,
+   "masters_valued": false,
+   "effective_years": 2,
+   "new_grad_program": false,
+   "starts_2027": false,
+   "phd_required": false,
+   "senior_title": false,
+   "manages_people": false,
+   "senior_language": false,
+   "experience_listed": true,
+   "fits_experience": false,
+   "target_company": false,
+   "score": 19,
+   "matched_skills": [
+    "Excel",
+    "Stakeholder communication"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "gh-rocketlab-8194855003",
@@ -30722,12 +30754,12 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "gh-andurilindustries-5274497007",
+   "id": "gh-andurilindustries-5210352007",
    "title": "Product Operations Manager, Maritime",
    "company": "Anduril",
    "location": "Costa Mesa, California, United States",
    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274497007?gh_jid=5274497007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210352007?gh_jid=5210352007",
    "posted": "2026-12-22T19:46:20-05:00",
    "source": "Company site",
    "remote": false,
@@ -30754,7 +30786,7 @@
     "Statistics",
     "Stakeholder communication"
    ],
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "gh-andurilindustries-5103907007",
@@ -101296,38 +101328,6 @@
    "first_seen": "2026-12-31"
   },
   {
-   "id": "gh-andurilindustries-5195711007",
-   "title": "Production Strategy & Operations",
-   "company": "Anduril",
-   "location": "Costa Mesa, California, United States",
-   "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5195711007?gh_jid=5195711007",
-   "posted": "2026-12-22T19:46:20-05:00",
-   "source": "Company site",
-   "remote": false,
-   "role": "Business analyst",
-   "la_area": false,
-   "requirements": "As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. REQUIRED QUALIFICATIONS You have 5+ years of experience in management consulting, investment banking, internal operations, a business analyst role - or some other experience where you just had to figure out how to get stuff done.",
-   "years_required": 5,
-   "masters_valued": false,
-   "effective_years": 5,
-   "new_grad_program": false,
-   "starts_2027": false,
-   "phd_required": false,
-   "senior_title": false,
-   "manages_people": false,
-   "senior_language": false,
-   "experience_listed": true,
-   "fits_experience": false,
-   "target_company": false,
-   "score": 0,
-   "matched_skills": [
-    "Excel",
-    "Stakeholder communication"
-   ],
-   "first_seen": "2026-12-31"
-  },
-  {
    "id": "gh-andurilindustries-5323469007",
    "title": "Senior Technical Program Manager",
    "company": "Anduril",
@@ -101396,7 +101396,7 @@
    "location": "San Francisco, California",
    "description": "RDQ225R487 Job Description Databricks is looking for a Senior Manager, Infrastructure Data Science to shape the future of Databricks infrastructure through data science. You will tackle some of the most complex challenges related to capacity planning, performance optimization, reliability engineering, infrastructure efficiency, and customer experience. You will lead a team of data scientists and work directly in partnership with engineering leaders to empower them with data-driven insights and solutions. At Databricks, we are obsessed with enabling data teams to solve the world's toughest prob",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002",
-   "posted": "2026-12-22T18:56:41-05:00",
+   "posted": "2026-12-31T16:46:45-05:00",
    "source": "Company site",
    "remote": false,
    "role": "Data scientist",
